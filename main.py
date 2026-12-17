@@ -1,6 +1,7 @@
 """Worst advice ever received, for a make.fun bounty.
 
 Wing the presentation, and watch credibility take flight instead.
+Revised: advice quoted first, cost lands in the final words.
 """
 import os
 
